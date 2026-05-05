@@ -37,5 +37,6 @@ int main()
     printf("Hello World\n");
     printf("5 + 3 = %d\n", add(5, 3));
     printf("Is 7 prime? %d\n", prime(7));
+    printf("Square of 4.5 = %.2f\n", square(4.5));
     return 0;
 }
