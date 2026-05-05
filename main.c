@@ -32,6 +32,16 @@ int factorial(int n)
     return result;
 }
 
+int gcd(int a, int b)
+{
+    while (b != 0)
+    {
+        int temp = b;
+        b = a % b;
+        a = temp;
+    }
+    return a;
+}
 int main()
 {
     printf("Hello World\n");
